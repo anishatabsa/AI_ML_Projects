@@ -436,7 +436,7 @@ story.append(PageBreak())
 story.append(h2("1.2 Research Code vs. Production Code"))
 story.append(
     para(
-        "The Assignment I notebook (<font face='Courier'>SE4ML_Assignment/Group112.ipynb</font>) is kept "
+        "The Assignment I notebook (<font face='Courier'>SE4ML_Assignment/Group112_v1.ipynb</font>) is kept "
         "unchanged as the <b>research prototype</b> and is submitted alongside this report; it is not "
         "modified. It is contrasted below against the <b>production package</b> built for Assignment II, "
         "using the inference/model-training component as the concrete example requested by the brief."

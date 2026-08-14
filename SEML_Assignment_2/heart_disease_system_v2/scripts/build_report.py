@@ -436,9 +436,9 @@ story.append(PageBreak())
 story.append(h2("1.2 Research Code vs. Production Code"))
 story.append(
     para(
-        "The Assignment I notebook (<font face='Courier'>SE4ML_Assignment/Group112.ipynb</font>) is kept "
+        "The Assignment I notebook (<font face='Courier'>SE4ML_Assignment/Group112_v1.ipynb</font>) is kept "
         "unchanged as the <b>research prototype</b> and is submitted alongside this report at "
-        "<font face='Courier'>docs/research_notebook/Group112.ipynb</font> in the code bundle; it is not "
+        "<font face='Courier'>docs/research_notebook/Group112_v1.ipynb</font> in the code bundle; it is not "
         "modified. It is contrasted below against the <b>production package</b> built for Assignment II, "
         "using the inference/model-training component as the concrete example requested by the brief."
     )
@@ -489,7 +489,7 @@ story.append(Spacer(1, 0.14 * inch))
 story.append(h3("Verbatim excerpt — Assignment I notebook, Section B (research code)"))
 story.append(
     para(
-        "Reproduced unmodified from <font face='Courier'>Group112.ipynb</font> for direct comparison "
+        "Reproduced unmodified from <font face='Courier'>Group112_v1.ipynb</font> for direct comparison "
         "against the production <font face='Courier'>DataRepository</font> in "
         "<font face='Courier'>repositories.py</font> (Objective 1.1): no type hints, no logging module, "
         "no error handling, only <font face='Courier'>print()</font> for status — the class this "
